@@ -4,63 +4,45 @@
 
 To install, just set up dependencies after clone.
 
-    $ npm install .
-    $ git submodule update --init
+    $ npm install
+
+And you can up the application (please replace the ENV parameter as your environment).
+
+    $ PASSWORD_SEED=yourpasswordseed MONGO_URI=yourmongouri npm start
 
 
-## Copy Configuration File
+## ENV Parameters
 
-First, copy `.dist` file to the own config file.
+### Required
 
-    $ cp config/default.js.dist config/default.js
+`PASSWORD_SEED`:
+* A password seed is used by password hash generator.
+* **WARNING**: If you change this parameter after the first user is created then the user lose the ability to login.
 
+`MONGO_URI`:
+* URI to connect MongoDB. This parameter is also by `MONGOHQ_URL` OR `MONGOLAB_URI`.
 
-## Configuration List
+### Option
 
-Here is an original distributed configuration.
+`PORT`:
+* Server port. default: `3000`.
 
-```
-{
-  server: {
-    port: 3000
-  },
-  app: {
-    title: 'Crocos Wiki'
-  },
-  security: {
-    confidential: '',
-    passwordSeed: "j9a5gt", // please change here
-    registrationWhiteList: [
-    ]
-  },
-  aws: {
-    bucket: 'crowi',
-    region: 'ap-northeast-1',
-    accessKeyId: '',
-    secretAccessKey: ''
-  },
-  mongodb: {
-    host: 'localhost',
-    dbname: 'crowi',
-    user: '',
-    password: ''
-  },
-  searcher: {
-    url: 'https:// ...' // crocos-wikis
-  },
-  google: {
-    clientId: '',
-    clientSecret: ''
-  },
-  facebook: {
-    appId: '',
-    secret: ''
-  },
-  session: {
-    secret: 'please input here some string',
-  }
-}
-```
+`NODE_ENV`:
+* `production` OR `development`.
+
+`REDIS_URL`:
+* URI to connect Redis (to session store). This parameter is also by REDISTOGO_URL.
+* Crowi uses MemoryStore as the session store as default if `REDIS_URL` is not passed. `REDIS_URL` parameter is an optional, but using Redis is strongly suggested in production mode.
+
+`SECRET_TOKEN`:
+* A secret key for verifying the integrity of signed cookies.
+
+## Configuration
+
+After your Crowi run, access to Crowi with your browser (e.g. http://crowi.example.com:3000).
+First time you access to Crowi, you have to create the first user (the user becomes an administrator).
+
+To configure others, access to `/admin` (the link placed the header).
 
 ## Set Up Facebook Application
 

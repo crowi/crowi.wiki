@@ -42,7 +42,7 @@ And you can up the application (please replace the ENV parameter as your environ
 After your Crowi run, access to Crowi with your browser (e.g. http://crowi.example.com:3000).
 First time you access to Crowi, you have to create the first user (the user becomes an administrator).
 
-To configure others, access to `/admin` (the link placed the header).
+To configure others, access to `/admin` (the link placed on the header).
 
 ## Set Up Facebook Application
 
@@ -85,7 +85,7 @@ In the sidebar on the left, select Credentials, then select **Create New Client 
        https://wiki.example.com/google/callback
 
 
-So, now you can get **Client ID** and **Client Secret**, copy these values and paste it on `config/default.js`.
+So, now you can get **Client ID** and **Client Secret**, copy these values and paste it to the fields on the setting.
 
 ### Set Up Consent Screen
 

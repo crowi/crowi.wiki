@@ -46,8 +46,7 @@ To configure others, access to `/admin` (the link placed on the header).
 
 ## Set Up Facebook Application
 
-to be writte.
-
+TBD.
 
 ## Set Up Google Project
 

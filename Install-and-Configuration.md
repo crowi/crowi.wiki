@@ -44,9 +44,6 @@ First time you access to Crowi, you have to create the first user (the user beco
 
 To configure others, access to `/admin` (the link placed on the header).
 
-## Set Up Facebook Application
-
-TBD.
 
 ## Set Up Google Project
 

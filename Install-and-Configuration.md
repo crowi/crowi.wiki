@@ -21,6 +21,11 @@ And you can up the application (please replace the ENV parameter as your environ
 
 `MONGO_URI`:
 * URI to connect MongoDB. This parameter is also by `MONGOHQ_URL` OR `MONGOLAB_URI`.
+    * Examples:
+        * `MONGO_URI=mongodb://localhost/crowi`
+        * `MONGO_URI=mongodb://localhost:27017/crowi_prod`
+        * `MONGO_URI=mongodb://crowi_user:password@localhost/crowi_prod2`
+
 
 ### Option
 
@@ -33,9 +38,15 @@ And you can up the application (please replace the ENV parameter as your environ
 `REDIS_URL`:
 * URI to connect Redis (to session store). This parameter is also by REDISTOGO_URL.
 * Crowi uses MemoryStore as the session store as default if `REDIS_URL` is not passed. `REDIS_URL` parameter is an optional, but using Redis is strongly suggested in production mode.
+* Example: `REDIS_URL=redis://localhost:6379`
 
 `SECRET_TOKEN`:
 * A secret key for verifying the integrity of signed cookies.
+
+`ELASTICSEARCH_URI`:
+* A URL of Elasticsearch. Also allowed `BONSAI_URL`.
+* Example: `ELASTICSEARCH_URI=http://127.0.0.1:9200/crowi_search`
+
 
 ## Configuration
 

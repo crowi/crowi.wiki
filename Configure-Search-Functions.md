@@ -4,18 +4,21 @@ To configure search functions, Crowi requires Elasticsearch Server and its confi
 
 ## Elasticsearch
 
-Crowi 1.5.x requires Elasticsearch 2.x with Kuromoji Analysis Plugin.
+### Crowi 1.6 and ES 2.x / 5.x
+
+- Crowi 1.6 and later supports Elasticsearch 5.x (Both ES 2.x)
+
 To install ES, see [ES's installation document](https://www.elastic.co/guide/en/elasticsearch/reference/2.4/_installation.html).
 
 Also, see [Japanese (kuromoji) Analysis Plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/2.4/analysis-kuromoji.html)
 
-**Note:** Crowi 1.6 will support Elasticsearch 5.x
+### Crowi 1.5.x and ES 2.x
 
+Crowi 1.5.x requires Elasticsearch 2.x with Kuromoji Analysis Plugin.
 
 ## ENV
 
 To enable search Launch Crowi with `ELASTICSEARCH_URI` env.
-
 
 e.g.
 

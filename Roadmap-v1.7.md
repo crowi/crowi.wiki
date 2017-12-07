@@ -16,4 +16,3 @@
 - Replace all tasks from `gulp` to `webpack`
 - Replace renderer from `marked` to [`remark`](https://github.com/wooorm/remark)
 - Replace presentation library from `reveal.js` to [`remark`](https://github.com/gnab/remark)
-- 

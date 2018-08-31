@@ -7,4 +7,3 @@ Index for Crowi documentation.
 ## For Contributors
 
 * [Development Build](https://github.com/crowi/crowi/wiki/Development-Build)
-* [Debbuging](https://github.com/crowi/crowi/wiki/Debbuging)

@@ -4,27 +4,40 @@
 
 # Plans
 
-
-## 1.6
-
-- I18N feature
-- Use Node 6.x
-
 ## 1.7
 
-- Notification
+- Move page tree
+- Share page to anonymous user
+- Grouped search results
+- Authenticate with GitHub
+- Using Node 8 and ES 6
 
 ## 1.8
 
-- Page Status
+- Page content I18N
+    - Set locale for each pages
+    - Search based on locales
+- Improve login and register flow
+- Search score bookmark count
 
-## 1.9
+## Future
 
-- Page Trees
+- Notification
+- Page trees view
 
 
 # Released Version
 
+## 1.6 
+
+- I18N feature
+- Support MathJax
+- Support PlantUML
+- Non-image file uploads and its settings,
+- Attachment remove
+- Attachment redirector and proxy
+- Delete page completely and delete redirect,
+- Use Node 6.x
 
 ## 1.5
 

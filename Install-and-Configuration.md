@@ -97,3 +97,37 @@ So, now you can get **Client ID** and **Client Secret**, copy these values and p
 ### Set Up Consent Screen
 
 Make sure that the email is set on **EMAIL ADDRESSS** field.
+
+## Set Up GitHub
+
+Enable configuration of GitHub, you can register and login by using github account.
+Configure `github` section,
+
+Registration/Login using GitHub account is also affected a whilelist setting on `security` section. You can restrict the user's registrations with the email whitelist or the organization name registered.
+
+
+For more help, go to the official document.
+[Creating an OAuth App | GitHub Developer Guide](https://developer.github.com/apps/building-oauth-apps/creating-an-oauth-app/)
+
+### Create Project
+
+To set up your project's consent screen, do the following:
+
+1. Go to the [Developer applications](https://github.com/settings/developers) on GitHub.
+2. Select **New OAuth App**.
+3. Fill forms and click **Register application**.
+
+### Create New OAuth App
+
+1. Fill forms as below:
+
+   If you set up this wiki on `wiki.example.com`, fill the as below:
+
+       https://wiki.example.com
+
+   And fill 'Authorization callback URL' field as below:
+
+       https://wiki.example.com/github/callback
+
+
+So, now you can get **Client ID** and **Client Secret**, copy these values and paste it to the fields on the setting.

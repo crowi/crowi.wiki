@@ -10,7 +10,7 @@ Crowi versioning policy.
 ### After `1.x` release Until it would be stable.
 
 - Master branch points to `1.x`.
-- During the period, develop `1.x+1` on `dev-v1.x+1` branch (e.g. `dev-v1.8`) and branches which appear for next version will be targeted to that branch.
+- During the period, develop `1.x+1` on `dev/v1.x+1` branch (e.g. `dev/v1.8`) and branches which appear for next version will be targeted to that branch.
 
 ### After it would be stable
 

@@ -4,14 +4,6 @@
 
 # Plans
 
-## 1.7
-
-- Move page tree
-- Share page to anonymous user
-- Grouped search results
-- Authenticate with GitHub
-- Using Node 8 and ES 6
-
 ## 1.8
 
 - Page content I18N
@@ -24,9 +16,17 @@
 
 - Notification
 - Page trees view
-
+- Document owner settings
 
 # Released Version
+
+## 1.7
+
+- Move page tree
+- Share page to anonymous user
+- Grouped search results
+- Authenticate with GitHub
+- Using Node 8 and ES 6
 
 ## 1.6 
 

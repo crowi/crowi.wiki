@@ -61,6 +61,6 @@ Sudachi is Japanese morphological analyzer.
 
 Crowi 1.7.0 bundles optional mapping file and Dockerfile using Sudachi.
 
-If you try Sudachi for Japanses search, move `mappings-sudachi.json` to `mappings.json` on `/resources/search` and rebuild search index.
+If you try Sudachi for Japanses search, move `mappings-sudachi.json` to `mappings.json` on `/resource/search` and rebuild search index.
 
 And also refer `/elasticsearch/Dockerfile.sudachi` to setup ES with Sudachi analyzer.

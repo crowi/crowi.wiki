@@ -76,12 +76,13 @@ To set up your project's consent screen, do the following:
 3. Fill forms and click **Create**.
 
 
-### Create New Client ID
+### Create New Client ID for OAuth
 
-In the sidebar on the left, select Credentials, then select **Create New Client ID**.
+In the sidebar on the left, select **Credentials**, then select **Create New Client ID**.
 
-1. Select **Web Application**
-2. Fill forms as below:
+1. Select **OAuth Client ID**
+2. Select **Web Application**
+3. Fill forms as below:
 
    If you set up this wiki on `wiki.example.com`, fill the as below:
 

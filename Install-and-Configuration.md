@@ -20,7 +20,7 @@ And you can up the application (please replace the ENV parameter as your environ
 * **WARNING**: If you change this parameter after the first user is created then the user lose the ability to login.
 
 `MONGO_URI`:
-* URI to connect MongoDB. This parameter is also by `MONGOHQ_URL` OR `MONGOLAB_URI`.
+* URI to connect MongoDB.
     * Examples:
         * `MONGO_URI=mongodb://localhost/crowi`
         * `MONGO_URI=mongodb://localhost:27017/crowi_prod`
